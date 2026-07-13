@@ -7,7 +7,7 @@ The simulation utilizes a time-evolution kinematic wave routing matrix to model 
 ## 🚀 Run Directly in Your Browser
 This project runs entirely inside Google Colab without needing any local computer installation or configuration.
 
-[![Open In Colab](https://google.com)](YOUR_COLAB_NOTEBOOK_LINK_HERE)
+[![Open In Colab](https://google.com)](https://colab.research.google.com/drive/1rYa6TWg8wNaBSb82uQRl296O3xB4pWIM?authuser=3#scrollTo=WRVvn05-86lY)
 
 ### How to use the interactive map:
 1. Click the **Open In Colab** badge above.
